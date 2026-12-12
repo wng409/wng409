@@ -1,8 +1,8 @@
 <h1 align="center">你好 👋, 我是 wng409</h1>
 
 <p align="center">
-  <a href="https://wng409.indevs.in" target="_blank">
-    <img src="https://img.shields.io/badge/Blog-https://wng409.indevs.in-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Blog" />
+  <a href="https://www.wng409.indevs.in" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-https://www.wng409.indevs.in-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Blog" />
   </a>
 </p>
 
